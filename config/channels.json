@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-19T17:50:58.018324Z",
+  "updated": "2026-11-28T17:16:25.330319Z",
   "notes": "Seed config for Canales RD. 'verified' records a probe from a US datacenter on 2026-10-23; 'blocked'/'untested' sources may work from a Dominican or residential connection. Re-run tools/check_sources.py from the parents' network before release.",
   "defaults": {
     "user_agent": "CanalesRD/1.0 (Linux; Android; Fire TV) ExoPlayerLib/1.9.4",
@@ -1546,6 +1546,16 @@
             "tvg_id": "CDNDeportes.do"
           },
           "origin": "manual"
+        },
+        {
+          "id": "cdndeportes36-auto-c11b07664057",
+          "kind": "hls",
+          "url": "https://stream.elseis.do/canal6/live_480.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -1663,6 +1673,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from iptvorg"
+        },
+        {
+          "id": "cdn37-auto-e1c4a2784efd",
+          "kind": "hls",
+          "url": "https://hls.tvabierta.net/hls/036.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -1714,6 +1734,16 @@
           "id": "coral39-auto-e41610692787",
           "kind": "hls",
           "url": "https://us.tvabierta.net/memfs/129f0603-c367-4cdc-b2c6-3470433031f8.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "coral39-auto-71b5e215e8a9",
+          "kind": "hls",
+          "url": "https://hls.tvabierta.net/hls/038.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
