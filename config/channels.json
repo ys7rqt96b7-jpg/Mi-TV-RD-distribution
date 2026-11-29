@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T17:16:25.330319Z",
+  "updated": "2026-11-29T17:19:29.047058Z",
   "notes": "Seed config for Canales RD. 'verified' records a probe from a US datacenter on 2026-10-23; 'blocked'/'untested' sources may work from a Dominican or residential connection. Re-run tools/check_sources.py from the parents' network before release.",
   "defaults": {
     "user_agent": "CanalesRD/1.0 (Linux; Android; Fire TV) ExoPlayerLib/1.9.4",
@@ -1346,6 +1346,16 @@
             "number": 29
           },
           "origin": "manual"
+        },
+        {
+          "id": "teleuniverso29-auto-c9de3a590db7",
+          "kind": "hls",
+          "url": "https://stream.haislin.com/ahoratv/index.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -1481,6 +1491,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "vtv32-auto-c11b07664057",
+          "kind": "hls",
+          "url": "https://stream.elseis.do/canal6/live_480.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -1551,6 +1571,16 @@
           "id": "cdndeportes36-auto-c11b07664057",
           "kind": "hls",
           "url": "https://stream.elseis.do/canal6/live_480.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "cdndeportes36-auto-5bcc6e701388",
+          "kind": "hls",
+          "url": "https://cdnfox.hostlagarto.com/cct49/index.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
@@ -1683,6 +1713,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "cdn37-auto-04e5e8a46aa7",
+          "kind": "hls",
+          "url": "https://cdnfox.hostlagarto.com/bajotechotv/index.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -1744,6 +1784,16 @@
           "id": "coral39-auto-71b5e215e8a9",
           "kind": "hls",
           "url": "https://hls.tvabierta.net/hls/038.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "coral39-auto-f2918d2c15f7",
+          "kind": "hls",
+          "url": "https://hls.tvabierta.net/hls/ztv.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
