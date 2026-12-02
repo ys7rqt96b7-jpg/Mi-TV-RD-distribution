@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "checked_at": "2026-12-01T16:45:49Z",
+ "checked_at": "2026-12-02T14:13:09Z",
  "runner": "github-us",
  "country": "US",
  "sources": {
   "rtvd4-official": {
    "id": "rtvd4-official",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:14Z",
+   "checked_at": "2026-12-02T14:11:56Z",
    "state": "ok",
    "http": 200,
    "height": 1080,
@@ -72,22 +72,22 @@
    ],
    "codec_state": "ok",
    "thumbnail": "rtvd4-official.jpg",
-   "ms": 4563
+   "ms": 10334
   },
   "rtvd4-youtube": {
    "id": "rtvd4-youtube",
    "kind": "youtube_live",
-   "checked_at": "2026-12-01T16:45:14Z",
-   "state": "not_live",
+   "checked_at": "2026-12-02T14:11:56Z",
+   "state": "untestable",
    "http": null,
    "height": null,
-   "reason": "nothing live right now",
-   "ms": 1277
+   "reason": "YouTube bot check on this network (datacenter IP)",
+   "ms": 2008
   },
   "rtvd4-tva": {
    "id": "rtvd4-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:14Z",
+   "checked_at": "2026-12-02T14:11:56Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -106,22 +106,22 @@
    ],
    "codec_state": "ok",
    "thumbnail": "rtvd4-tva.jpg",
-   "ms": 1907
+   "ms": 4468
   },
   "rtvd4-tva-memfs": {
    "id": "rtvd4-tva-memfs",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:14Z",
+   "checked_at": "2026-12-02T14:11:56Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 158
+   "ms": 304
   },
   "rtvd4-tva-cat": {
    "id": "rtvd4-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:14Z",
+   "checked_at": "2026-12-02T14:11:56Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -140,12 +140,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "rtvd4-tva-cat.jpg",
-   "ms": 1969
+   "ms": 4955
   },
   "rtvd4-iptvorg-cat": {
    "id": "rtvd4-iptvorg-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:14Z",
+   "checked_at": "2026-12-02T14:11:56Z",
    "state": "ok",
    "http": 200,
    "height": 1080,
@@ -210,12 +210,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "rtvd4-iptvorg-cat.jpg",
-   "ms": 4448
+   "ms": 10368
   },
   "tm5-official-live2": {
    "id": "tm5-official-live2",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:14Z",
+   "checked_at": "2026-12-02T14:11:57Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -234,12 +234,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "tm5-official-live2.jpg",
-   "ms": 1867
+   "ms": 3841
   },
   "tm5-official-live4": {
    "id": "tm5-official-live4",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:15Z",
+   "checked_at": "2026-12-02T14:11:58Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -258,12 +258,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "tm5-official-live4.jpg",
-   "ms": 1977
+   "ms": 3939
   },
   "tm5-official-55": {
    "id": "tm5-official-55",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:16Z",
+   "checked_at": "2026-12-02T14:12:01Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -282,22 +282,22 @@
    ],
    "codec_state": "ok",
    "thumbnail": "tm5-official-55.jpg",
-   "ms": 1715
+   "ms": 3276
   },
   "tm5-tva-memfs": {
    "id": "tm5-tva-memfs",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:16Z",
+   "checked_at": "2026-12-02T14:12:01Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 109
+   "ms": 248
   },
   "tm5-tva": {
    "id": "tm5-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:16Z",
+   "checked_at": "2026-12-02T14:12:01Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -316,12 +316,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "tm5-tva.jpg",
-   "ms": 1435
+   "ms": 3790
   },
   "tm5-tva-cat": {
    "id": "tm5-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:16Z",
+   "checked_at": "2026-12-02T14:12:01Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -340,12 +340,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "tm5-tva-cat.jpg",
-   "ms": 1701
+   "ms": 3853
   },
   "tm5-iptvorg-cat": {
    "id": "tm5-iptvorg-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:17Z",
+   "checked_at": "2026-12-02T14:12:02Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -364,22 +364,22 @@
    ],
    "codec_state": "ok",
    "thumbnail": "tm5-iptvorg-cat.jpg",
-   "ms": 1717
+   "ms": 3385
   },
   "tm5-restream-51": {
    "id": "tm5-restream-51",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:17Z",
+   "checked_at": "2026-12-02T14:12:04Z",
    "state": "down",
    "http": null,
    "height": null,
-   "reason": "curl: (7) Failed to connect to 51.81.93.29 port 8084 after 17 ms: Could not conn",
-   "ms": 27
+   "reason": "curl: (7) Failed to connect to 51.81.93.29 port 8084 after 60 ms: Could not conn",
+   "ms": 67
   },
   "telemicro5-auto-c77695365cf7": {
    "id": "telemicro5-auto-c77695365cf7",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:17Z",
+   "checked_at": "2026-12-02T14:12:04Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -398,12 +398,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "telemicro5-auto-c77695365cf7.jpg",
-   "ms": 4469
+   "ms": 5702
   },
   "a7-official": {
    "id": "a7-official",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:18Z",
+   "checked_at": "2026-12-02T14:12:05Z",
    "state": "ok",
    "http": 200,
    "height": 720,
@@ -472,12 +472,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "a7-official.jpg",
-   "ms": 2019
+   "ms": 4002
   },
   "a7-official-page": {
    "id": "a7-official-page",
    "kind": "page_regex",
-   "checked_at": "2026-12-01T16:45:18Z",
+   "checked_at": "2026-12-02T14:12:05Z",
    "state": "ok",
    "http": 200,
    "height": 720,
@@ -546,12 +546,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "a7-official-page.jpg",
-   "ms": 1861
+   "ms": 3837
   },
   "a7-tva": {
    "id": "a7-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:18Z",
+   "checked_at": "2026-12-02T14:12:06Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -570,22 +570,22 @@
    ],
    "codec_state": "ok",
    "thumbnail": "a7-tva.jpg",
-   "ms": 1342
+   "ms": 3632
   },
   "a7-wind-ams": {
    "id": "a7-wind-ams",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:18Z",
+   "checked_at": "2026-12-02T14:12:07Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 169
+   "ms": 223
   },
   "a7-tva-cat": {
    "id": "a7-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:19Z",
+   "checked_at": "2026-12-02T14:12:07Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -604,12 +604,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "a7-tva-cat.jpg",
-   "ms": 1352
+   "ms": 3549
   },
   "a7-iptvorg-cat": {
    "id": "a7-iptvorg-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:19Z",
+   "checked_at": "2026-12-02T14:12:07Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -628,32 +628,32 @@
    ],
    "codec_state": "ok",
    "thumbnail": "a7-iptvorg-cat.jpg",
-   "ms": 1380
+   "ms": 3637
   },
   "antena7-auto-c3569bd67a5b": {
    "id": "antena7-auto-c3569bd67a5b",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:20Z",
+   "checked_at": "2026-12-02T14:12:09Z",
    "state": "down",
    "http": null,
    "height": null,
    "reason": "curl: (6) Could not resolve host: alba-do-antena7-antena7.stream.mediatiquestrea",
-   "ms": 68
+   "ms": 25
   },
   "tm8-tva-memfs": {
    "id": "tm8-tva-memfs",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:20Z",
+   "checked_at": "2026-12-02T14:12:09Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 117
+   "ms": 246
   },
   "tm8-tva-cat": {
    "id": "tm8-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:20Z",
+   "checked_at": "2026-12-02T14:12:09Z",
    "state": "ok",
    "http": 200,
    "height": 480,
@@ -672,12 +672,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "tm8-tva-cat.jpg",
-   "ms": 1829
+   "ms": 4224
   },
   "telemedios8-auto-92e993365024": {
    "id": "telemedios8-auto-92e993365024",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:20Z",
+   "checked_at": "2026-12-02T14:12:09Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -696,12 +696,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "telemedios8-auto-92e993365024.jpg",
-   "ms": 1352
+   "ms": 3718
   },
   "telemedios8-auto-d1312d30b5eb": {
    "id": "telemedios8-auto-d1312d30b5eb",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:20Z",
+   "checked_at": "2026-12-02T14:12:09Z",
    "state": "ok",
    "http": 200,
    "height": 480,
@@ -720,12 +720,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "telemedios8-auto-d1312d30b5eb.jpg",
-   "ms": 1887
+   "ms": 4161
   },
   "cv9-wind": {
    "id": "cv9-wind",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:20Z",
+   "checked_at": "2026-12-02T14:12:10Z",
    "state": "ok",
    "http": 200,
    "height": 1080,
@@ -764,12 +764,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cv9-wind.jpg",
-   "ms": 7775
+   "ms": 10872
   },
   "cv9-tva": {
    "id": "cv9-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:20Z",
+   "checked_at": "2026-12-02T14:12:10Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -788,12 +788,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cv9-tva.jpg",
-   "ms": 1357
+   "ms": 3753
   },
   "cv9-dm": {
    "id": "cv9-dm",
    "kind": "dailymotion",
-   "checked_at": "2026-12-01T16:45:21Z",
+   "checked_at": "2026-12-02T14:12:11Z",
    "state": "ok",
    "http": 200,
    "height": 180,
@@ -816,22 +816,22 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cv9-dm.jpg",
-   "ms": 10337
+   "ms": 9781
   },
   "cv9-tva-memfs": {
    "id": "cv9-tva-memfs",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:21Z",
+   "checked_at": "2026-12-02T14:12:13Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 119
+   "ms": 246
   },
   "cv9-tva-cat": {
    "id": "cv9-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:22Z",
+   "checked_at": "2026-12-02T14:12:13Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -850,12 +850,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cv9-tva-cat.jpg",
-   "ms": 1443
+   "ms": 3706
   },
   "cv9-iptvorg-cat": {
    "id": "cv9-iptvorg-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:22Z",
+   "checked_at": "2026-12-02T14:12:13Z",
    "state": "ok",
    "http": 200,
    "height": 1080,
@@ -894,12 +894,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cv9-iptvorg-cat.jpg",
-   "ms": 7770
+   "ms": 10904
   },
   "ta10-tva": {
    "id": "ta10-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:22Z",
+   "checked_at": "2026-12-02T14:12:14Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -918,42 +918,42 @@
    ],
    "codec_state": "ok",
    "thumbnail": "ta10-tva.jpg",
-   "ms": 1388
+   "ms": 3585
   },
   "ta10-dc-page": {
    "id": "ta10-dc-page",
    "kind": "page_regex",
-   "checked_at": "2026-12-01T16:45:22Z",
+   "checked_at": "2026-12-02T14:12:14Z",
    "state": "down",
    "http": 403,
    "height": null,
    "reason": "HTTP 403",
-   "ms": 1073
+   "ms": 1462
   },
   "ta10-dm": {
    "id": "ta10-dm",
    "kind": "dailymotion",
-   "checked_at": "2026-12-01T16:45:23Z",
+   "checked_at": "2026-12-02T14:12:16Z",
    "state": "down",
    "http": 403,
    "height": null,
    "reason": "HTTP 403",
-   "ms": 441
+   "ms": 537
   },
   "ta10-wind-ams": {
    "id": "ta10-wind-ams",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:23Z",
+   "checked_at": "2026-12-02T14:12:16Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 148
+   "ms": 213
   },
   "ta10-tva-cat": {
    "id": "ta10-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:23Z",
+   "checked_at": "2026-12-02T14:12:16Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -972,12 +972,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "ta10-tva-cat.jpg",
-   "ms": 1340
+   "ms": 3563
   },
   "ta10-restream-45": {
    "id": "ta10-restream-45",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:23Z",
+   "checked_at": "2026-12-02T14:12:17Z",
    "state": "ok",
    "http": 200,
    "height": 1080,
@@ -996,32 +996,32 @@
    ],
    "codec_state": "ok",
    "thumbnail": "ta10-restream-45.jpg",
-   "ms": 3541
+   "ms": 4417
   },
   "ta10-restream-168": {
    "id": "ta10-restream-168",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:23Z",
+   "checked_at": "2026-12-02T14:12:17Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 130
+   "ms": 212
   },
   "ta10-restream-51": {
    "id": "ta10-restream-51",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:23Z",
+   "checked_at": "2026-12-02T14:12:17Z",
    "state": "down",
    "http": null,
    "height": null,
-   "reason": "curl: (7) Failed to connect to 51.81.93.29 port 8084 after 26 ms: Could not conn",
-   "ms": 33
+   "reason": "curl: (7) Failed to connect to 51.81.93.29 port 8084 after 60 ms: Could not conn",
+   "ms": 66
   },
   "ta10-iptvorg-cat": {
    "id": "ta10-iptvorg-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:24Z",
+   "checked_at": "2026-12-02T14:12:17Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1040,12 +1040,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "ta10-iptvorg-cat.jpg",
-   "ms": 1317
+   "ms": 3583
   },
   "ts11-wind": {
    "id": "ts11-wind",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:24Z",
+   "checked_at": "2026-12-02T14:12:20Z",
    "state": "ok",
    "http": 200,
    "height": 1080,
@@ -1054,8 +1054,18 @@
     {
      "codec_name": "h264",
      "codec_type": "video",
-     "width": 0,
-     "height": 0
+     "width": 1920,
+     "height": 1080
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio"
+    },
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1920,
+     "height": 1080
     },
     {
      "codec_name": "aac",
@@ -1066,16 +1076,6 @@
      "codec_type": "video",
      "width": 0,
      "height": 0
-    },
-    {
-     "codec_name": "aac",
-     "codec_type": "audio"
-    },
-    {
-     "codec_name": "h264",
-     "codec_type": "video",
-     "width": 1536,
-     "height": 1024
     },
     {
      "codec_name": "aac",
@@ -1084,42 +1084,56 @@
    ],
    "codec_state": "ok",
    "thumbnail": "ts11-wind.jpg",
-   "ms": 7472
+   "ms": 11213
   },
   "ts11-dc-page": {
    "id": "ts11-dc-page",
    "kind": "page_regex",
-   "checked_at": "2026-12-01T16:45:25Z",
+   "checked_at": "2026-12-02T14:12:20Z",
    "state": "down",
    "http": null,
    "height": null,
    "reason": "no regex match on page",
-   "ms": 634
+   "ms": 871
   },
   "ts11-dm": {
    "id": "ts11-dm",
    "kind": "dailymotion",
-   "checked_at": "2026-12-01T16:45:25Z",
+   "checked_at": "2026-12-02T14:12:21Z",
    "state": "down",
    "http": 403,
    "height": null,
    "reason": "HTTP 403",
-   "ms": 421
+   "ms": 541
   },
   "ts11-tva": {
    "id": "ts11-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:26Z",
-   "state": "down",
-   "http": 502,
-   "height": null,
-   "reason": "HTTP 502",
-   "ms": 83
+   "checked_at": "2026-12-02T14:12:21Z",
+   "state": "ok",
+   "http": 200,
+   "height": 1024,
+   "reason": "ok",
+   "codecs": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1920,
+     "height": 1080
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio"
+    }
+   ],
+   "codec_state": "ok",
+   "thumbnail": "ts11-tva.jpg",
+   "ms": 6360
   },
   "ts11-tva-cat": {
    "id": "ts11-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:26Z",
+   "checked_at": "2026-12-02T14:12:21Z",
    "state": "ok",
    "http": 200,
    "height": 1024,
@@ -1138,12 +1152,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "ts11-tva-cat.jpg",
-   "ms": 2513
+   "ms": 6432
   },
   "ts11-iptvorg-cat": {
    "id": "ts11-iptvorg-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:27Z",
+   "checked_at": "2026-12-02T14:12:21Z",
    "state": "ok",
    "http": 200,
    "height": 1080,
@@ -1152,8 +1166,18 @@
     {
      "codec_name": "h264",
      "codec_type": "video",
-     "width": 0,
-     "height": 0
+     "width": 1920,
+     "height": 1080
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio"
+    },
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1920,
+     "height": 1080
     },
     {
      "codec_name": "aac",
@@ -1164,16 +1188,6 @@
      "codec_type": "video",
      "width": 0,
      "height": 0
-    },
-    {
-     "codec_name": "aac",
-     "codec_type": "audio"
-    },
-    {
-     "codec_name": "h264",
-     "codec_type": "video",
-     "width": 1536,
-     "height": 1024
     },
     {
      "codec_name": "aac",
@@ -1182,32 +1196,32 @@
    ],
    "codec_state": "ok",
    "thumbnail": "ts11-iptvorg-cat.jpg",
-   "ms": 7181
+   "ms": 11106
   },
   "ts11-youtube": {
    "id": "ts11-youtube",
    "kind": "youtube_live",
-   "checked_at": "2026-12-01T16:45:28Z",
+   "checked_at": "2026-12-02T14:12:21Z",
    "state": "not_live",
    "http": null,
    "height": null,
    "reason": "nothing live right now",
-   "ms": 613
+   "ms": 679
   },
   "ts11-youtube-sin": {
    "id": "ts11-youtube-sin",
    "kind": "youtube_live",
-   "checked_at": "2026-12-01T16:45:28Z",
+   "checked_at": "2026-12-02T14:12:22Z",
    "state": "not_live",
    "http": null,
    "height": null,
    "reason": "nothing live right now",
-   "ms": 734
+   "ms": 695
   },
   "telesistema11-auto-76ae596d5c74": {
    "id": "telesistema11-auto-76ae596d5c74",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:29Z",
+   "checked_at": "2026-12-02T14:12:23Z",
    "state": "ok",
    "http": 200,
    "height": 1024,
@@ -1226,12 +1240,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "telesistema11-auto-76ae596d5c74.jpg",
-   "ms": 2474
+   "ms": 5162
   },
   "tc13-official-live2": {
    "id": "tc13-official-live2",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:29Z",
+   "checked_at": "2026-12-02T14:12:24Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1250,12 +1264,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "tc13-official-live2.jpg",
-   "ms": 1729
+   "ms": 3355
   },
   "tc13-official-live4": {
    "id": "tc13-official-live4",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:29Z",
+   "checked_at": "2026-12-02T14:12:27Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1274,22 +1288,22 @@
    ],
    "codec_state": "ok",
    "thumbnail": "tc13-official-live4.jpg",
-   "ms": 1729
+   "ms": 3364
   },
   "tc13-tva-memfs": {
    "id": "tc13-tva-memfs",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:31Z",
+   "checked_at": "2026-12-02T14:12:28Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 115
+   "ms": 241
   },
   "tc13-tva": {
    "id": "tc13-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:31Z",
+   "checked_at": "2026-12-02T14:12:28Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1308,22 +1322,22 @@
    ],
    "codec_state": "ok",
    "thumbnail": "tc13-tva.jpg",
-   "ms": 1450
+   "ms": 4299
   },
   "tc13-wind-ams": {
    "id": "tc13-wind-ams",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:31Z",
+   "checked_at": "2026-12-02T14:12:28Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 128
+   "ms": 235
   },
   "tc13-tva-cat": {
    "id": "tc13-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:31Z",
+   "checked_at": "2026-12-02T14:12:28Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1342,12 +1356,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "tc13-tva-cat.jpg",
-   "ms": 1418
+   "ms": 4221
   },
   "tc13-iptvorg-cat": {
    "id": "tc13-iptvorg-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:31Z",
+   "checked_at": "2026-12-02T14:12:28Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1366,32 +1380,32 @@
    ],
    "codec_state": "ok",
    "thumbnail": "tc13-iptvorg-cat.jpg",
-   "ms": 1715
+   "ms": 3605
   },
   "tc13-restream-51": {
    "id": "tc13-restream-51",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:31Z",
+   "checked_at": "2026-12-02T14:12:31Z",
    "state": "down",
    "http": null,
    "height": null,
-   "reason": "curl: (7) Failed to connect to 51.81.93.29 port 8084 after 20 ms: Could not conn",
-   "ms": 26
+   "reason": "curl: (7) Failed to connect to 51.81.93.29 port 8084 after 65 ms: Could not conn",
+   "ms": 71
   },
   "tc13-youtube": {
    "id": "tc13-youtube",
    "kind": "youtube_live",
-   "checked_at": "2026-12-01T16:45:31Z",
+   "checked_at": "2026-12-02T14:12:31Z",
    "state": "untestable",
    "http": null,
    "height": null,
    "reason": "YouTube bot check on this network (datacenter IP)",
-   "ms": 1893
+   "ms": 1668
   },
   "d15-official-live4": {
    "id": "d15-official-live4",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:32Z",
+   "checked_at": "2026-12-02T14:12:31Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1410,12 +1424,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "d15-official-live4.jpg",
-   "ms": 1753
+   "ms": 3469
   },
   "d15-official-live2": {
    "id": "d15-official-live2",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:32Z",
+   "checked_at": "2026-12-02T14:12:32Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1434,12 +1448,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "d15-official-live2.jpg",
-   "ms": 1788
+   "ms": 3499
   },
   "d15-tva": {
    "id": "d15-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:32Z",
+   "checked_at": "2026-12-02T14:12:32Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1458,22 +1472,22 @@
    ],
    "codec_state": "ok",
    "thumbnail": "d15-tva.jpg",
-   "ms": 1428
+   "ms": 3792
   },
   "d15-tva-memfs": {
    "id": "d15-tva-memfs",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:33Z",
+   "checked_at": "2026-12-02T14:12:32Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 104
+   "ms": 244
   },
   "d15-tva-cat": {
    "id": "d15-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:33Z",
+   "checked_at": "2026-12-02T14:12:32Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1492,12 +1506,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "d15-tva-cat.jpg",
-   "ms": 1423
+   "ms": 3772
   },
   "d15-iptvorg-cat": {
    "id": "d15-iptvorg-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:33Z",
+   "checked_at": "2026-12-02T14:12:32Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1516,22 +1530,22 @@
    ],
    "codec_state": "ok",
    "thumbnail": "d15-iptvorg-cat.jpg",
-   "ms": 1688
+   "ms": 3472
   },
   "digital15-auto-6fd0302e7a32": {
    "id": "digital15-auto-6fd0302e7a32",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:34Z",
+   "checked_at": "2026-12-02T14:12:33Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 114
+   "ms": 213
   },
   "cielo-provider": {
    "id": "cielo-provider",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:34Z",
+   "checked_at": "2026-12-02T14:12:33Z",
    "state": "ok",
    "http": 200,
    "height": 1080,
@@ -1554,12 +1568,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cielo-provider.jpg",
-   "ms": 2655
+   "ms": 5406
   },
   "cielo-tva": {
    "id": "cielo-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:34Z",
+   "checked_at": "2026-12-02T14:12:35Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1578,12 +1592,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cielo-tva.jpg",
-   "ms": 1576
+   "ms": 4115
   },
   "cielo-tva-cat": {
    "id": "cielo-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:34Z",
+   "checked_at": "2026-12-02T14:12:35Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1602,12 +1616,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cielo-tva-cat.jpg",
-   "ms": 1486
+   "ms": 4193
   },
   "cielo-iptvorg-cat": {
    "id": "cielo-iptvorg-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:34Z",
+   "checked_at": "2026-12-02T14:12:36Z",
    "state": "ok",
    "http": 200,
    "height": 1080,
@@ -1630,22 +1644,22 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cielo-iptvorg-cat.jpg",
-   "ms": 2413
+   "ms": 5197
   },
   "cielotv20-auto-5a20abcb4745": {
    "id": "cielotv20-auto-5a20abcb4745",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:34Z",
+   "checked_at": "2026-12-02T14:12:36Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 85
+   "ms": 245
   },
   "cielotv20-auto-1a9ad4b61047": {
    "id": "cielotv20-auto-1a9ad4b61047",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:34Z",
+   "checked_at": "2026-12-02T14:12:36Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1664,41 +1678,31 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cielotv20-auto-1a9ad4b61047.jpg",
-   "ms": 1447
+   "ms": 4252
   },
   "tu29-dm": {
    "id": "tu29-dm",
    "kind": "dailymotion",
-   "checked_at": "2026-12-01T16:45:35Z",
+   "checked_at": "2026-12-02T14:12:36Z",
    "state": "down",
    "http": 403,
    "height": null,
    "reason": "HTTP 403",
-   "ms": 491
+   "ms": 494
   },
   "tu29-tva": {
    "id": "tu29-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:35Z",
-   "state": "down",
-   "http": 502,
-   "height": null,
-   "reason": "HTTP 502",
-   "ms": 95
-  },
-  "tu29-tva-cat": {
-   "id": "tu29-tva-cat",
-   "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:35Z",
+   "checked_at": "2026-12-02T14:12:37Z",
    "state": "ok",
    "http": 200,
-   "height": 480,
+   "height": null,
    "reason": "ok",
    "codecs": [
     {
      "codec_name": "h264",
      "codec_type": "video",
-     "width": 720,
+     "width": 848,
      "height": 480
     },
     {
@@ -1707,13 +1711,23 @@
     }
    ],
    "codec_state": "ok",
-   "thumbnail": "tu29-tva-cat.jpg",
-   "ms": 2432
+   "thumbnail": "tu29-tva.jpg",
+   "ms": 3633
+  },
+  "tu29-tva-cat": {
+   "id": "tu29-tva-cat",
+   "kind": "catalog",
+   "checked_at": "2026-12-02T14:12:38Z",
+   "state": "down",
+   "http": 503,
+   "height": null,
+   "reason": "HTTP 503",
+   "ms": 218
   },
   "teleuniverso29-auto-c9de3a590db7": {
    "id": "teleuniverso29-auto-c9de3a590db7",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:35Z",
+   "checked_at": "2026-12-02T14:12:38Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1732,36 +1746,32 @@
    ],
    "codec_state": "ok",
    "thumbnail": "teleuniverso29-auto-c9de3a590db7.jpg",
-   "ms": 1857
+   "ms": 1352
   },
   "teleuniverso29-auto-e28fff8d54c5": {
    "id": "teleuniverso29-auto-e28fff8d54c5",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:36Z",
-   "state": "ok",
-   "http": 200,
-   "height": 480,
-   "reason": "ok",
-   "codecs": [
-    {
-     "codec_name": "h264",
-     "codec_type": "video",
-     "width": 720,
-     "height": 480
-    },
-    {
-     "codec_name": "aac",
-     "codec_type": "audio"
-    }
-   ],
-   "codec_state": "ok",
-   "thumbnail": "teleuniverso29-auto-e28fff8d54c5.jpg",
-   "ms": 2352
+   "checked_at": "2026-12-02T14:12:39Z",
+   "state": "down",
+   "http": 404,
+   "height": null,
+   "reason": "HTTP 404",
+   "ms": 291
+  },
+  "teleuniverso29-auto-b15cca6ba842": {
+   "id": "teleuniverso29-auto-b15cca6ba842",
+   "kind": "hls",
+   "checked_at": "2026-12-02T14:12:39Z",
+   "state": "down",
+   "http": 503,
+   "height": null,
+   "reason": "HTTP 503",
+   "ms": 237
   },
   "vtv-lsg": {
    "id": "vtv-lsg",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:36Z",
+   "checked_at": "2026-12-02T14:12:39Z",
    "state": "ok",
    "http": 200,
    "height": 1080,
@@ -1780,12 +1790,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "vtv-lsg.jpg",
-   "ms": 2242
+   "ms": 4451
   },
   "vtv-lsg-mono": {
    "id": "vtv-lsg-mono",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:36Z",
+   "checked_at": "2026-12-02T14:12:39Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1804,12 +1814,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "vtv-lsg-mono.jpg",
-   "ms": 1631
+   "ms": 3492
   },
   "vtv-lsg-3507": {
    "id": "vtv-lsg-3507",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:37Z",
+   "checked_at": "2026-12-02T14:12:40Z",
    "state": "ok",
    "http": 200,
    "height": 1080,
@@ -1828,22 +1838,22 @@
    ],
    "codec_state": "ok",
    "thumbnail": "vtv-lsg-3507.jpg",
-   "ms": 3051
+   "ms": 5177
   },
   "vtv-tva": {
    "id": "vtv-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:37Z",
+   "checked_at": "2026-12-02T14:12:40Z",
    "state": "down",
    "http": 502,
    "height": null,
    "reason": "HTTP 502",
-   "ms": 104
+   "ms": 236
   },
   "vtv-tva-cat": {
    "id": "vtv-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:37Z",
+   "checked_at": "2026-12-02T14:12:40Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1862,12 +1872,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "vtv-tva-cat.jpg",
-   "ms": 1332
+   "ms": 3844
   },
   "vtv-iptvorg-cat": {
    "id": "vtv-iptvorg-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:38Z",
+   "checked_at": "2026-12-02T14:12:41Z",
    "state": "ok",
    "http": 200,
    "height": 1080,
@@ -1886,42 +1896,42 @@
    ],
    "codec_state": "ok",
    "thumbnail": "vtv-iptvorg-cat.jpg",
-   "ms": 2812
+   "ms": 5285
   },
   "vtv-youtube": {
    "id": "vtv-youtube",
    "kind": "youtube_live",
-   "checked_at": "2026-12-01T16:45:38Z",
-   "state": "untestable",
+   "checked_at": "2026-12-02T14:12:41Z",
+   "state": "not_live",
    "http": null,
    "height": null,
-   "reason": "YouTube bot check on this network (datacenter IP)",
-   "ms": 2075
+   "reason": "nothing live right now",
+   "ms": 1755
   },
   "vtv32-auto-be4cae101fca": {
    "id": "vtv32-auto-be4cae101fca",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:38Z",
+   "checked_at": "2026-12-02T14:12:43Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 131
+   "ms": 315
   },
   "vtv32-auto-43580189fa4f": {
    "id": "vtv32-auto-43580189fa4f",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:38Z",
+   "checked_at": "2026-12-02T14:12:43Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 126
+   "ms": 238
   },
   "vtv32-auto-c9de3a590db7": {
    "id": "vtv32-auto-c9de3a590db7",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:38Z",
+   "checked_at": "2026-12-02T14:12:43Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1940,12 +1950,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "vtv32-auto-c9de3a590db7.jpg",
-   "ms": 1921
+   "ms": 1206
   },
   "vtv32-auto-c11b07664057": {
    "id": "vtv32-auto-c11b07664057",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:38Z",
+   "checked_at": "2026-12-02T14:12:43Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1964,12 +1974,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "vtv32-auto-c11b07664057.jpg",
-   "ms": 2020
+   "ms": 1556
   },
   "vtv32-auto-e1c4a2784efd": {
    "id": "vtv32-auto-e1c4a2784efd",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:39Z",
+   "checked_at": "2026-12-02T14:12:44Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -1988,12 +1998,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "vtv32-auto-e1c4a2784efd.jpg",
-   "ms": 1333
+   "ms": 3844
   },
   "cdnd-tva": {
    "id": "cdnd-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:40Z",
+   "checked_at": "2026-12-02T14:12:44Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -2012,12 +2022,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cdnd-tva.jpg",
-   "ms": 1338
+   "ms": 3788
   },
   "cdnd-dm": {
    "id": "cdnd-dm",
    "kind": "dailymotion",
-   "checked_at": "2026-12-01T16:45:40Z",
+   "checked_at": "2026-12-02T14:12:44Z",
    "state": "ok",
    "http": 200,
    "height": 288,
@@ -2046,22 +2056,36 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cdnd-dm.jpg",
-   "ms": 8895
+   "ms": 10927
   },
   "cdnd-tva-cat": {
    "id": "cdnd-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:40Z",
-   "state": "down",
-   "http": null,
-   "height": null,
-   "reason": "how to fix it, please visit the webpage mentioned above.",
-   "ms": 104
+   "checked_at": "2026-12-02T14:12:45Z",
+   "state": "ok",
+   "http": 200,
+   "height": 1080,
+   "reason": "ok",
+   "codecs": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1920,
+     "height": 1080
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio"
+    }
+   ],
+   "codec_state": "ok",
+   "thumbnail": "cdnd-tva-cat.jpg",
+   "ms": 4177
   },
   "cdnd-iptvorg-cat": {
    "id": "cdnd-iptvorg-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:40Z",
+   "checked_at": "2026-12-02T14:12:45Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -2080,12 +2104,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cdnd-iptvorg-cat.jpg",
-   "ms": 1312
+   "ms": 3835
   },
   "cdndeportes36-auto-c11b07664057": {
    "id": "cdndeportes36-auto-c11b07664057",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:40Z",
+   "checked_at": "2026-12-02T14:12:46Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -2104,22 +2128,36 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cdndeportes36-auto-c11b07664057.jpg",
-   "ms": 2003
+   "ms": 1370
   },
   "cdndeportes36-auto-5bcc6e701388": {
    "id": "cdndeportes36-auto-5bcc6e701388",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:40Z",
-   "state": "down",
-   "http": null,
-   "height": null,
-   "reason": "how to fix it, please visit the webpage mentioned above.",
-   "ms": 92
+   "checked_at": "2026-12-02T14:12:47Z",
+   "state": "ok",
+   "http": 200,
+   "height": 1080,
+   "reason": "ok",
+   "codecs": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1920,
+     "height": 1080
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio"
+    }
+   ],
+   "codec_state": "ok",
+   "thumbnail": "cdndeportes36-auto-5bcc6e701388.jpg",
+   "ms": 3805
   },
   "cdn37-tva": {
    "id": "cdn37-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:40Z",
+   "checked_at": "2026-12-02T14:12:48Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -2128,8 +2166,8 @@
     {
      "codec_name": "h264",
      "codec_type": "video",
-     "width": 848,
-     "height": 480
+     "width": 640,
+     "height": 360
     },
     {
      "codec_name": "aac",
@@ -2138,66 +2176,57 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cdn37-tva.jpg",
-   "ms": 1275
+   "ms": 3872
   },
   "cdn37-dm": {
    "id": "cdn37-dm",
    "kind": "dailymotion",
-   "checked_at": "2026-12-01T16:45:41Z",
+   "checked_at": "2026-12-02T14:12:48Z",
    "state": "ok",
    "http": 200,
    "height": 288,
    "reason": "ok",
-   "codecs": [
-    {
-     "codec_name": "aac",
-     "codec_type": "audio"
-    },
-    {
-     "codec_name": "aac",
-     "codec_type": "audio"
-    },
-    {
-     "codec_name": "h264",
-     "codec_type": "video",
-     "width": 512,
-     "height": 288
-    },
-    {
-     "codec_name": "h264",
-     "codec_type": "video",
-     "width": 320,
-     "height": 184
-    }
-   ],
-   "codec_state": "ok",
-   "thumbnail": "cdn37-dm.jpg",
-   "ms": 5971
+   "codec_state": "unverified",
+   "ms": 21258
   },
   "cdn37-tva-cat": {
    "id": "cdn37-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:41Z",
-   "state": "down",
-   "http": null,
-   "height": null,
-   "reason": "how to fix it, please visit the webpage mentioned above.",
-   "ms": 53
+   "checked_at": "2026-12-02T14:12:49Z",
+   "state": "ok",
+   "http": 200,
+   "height": 1080,
+   "reason": "ok",
+   "codecs": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1920,
+     "height": 1080
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio"
+    }
+   ],
+   "codec_state": "ok",
+   "thumbnail": "cdn37-tva-cat.jpg",
+   "ms": 3832
   },
   "cdn37-restream-190": {
    "id": "cdn37-restream-190",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:41Z",
+   "checked_at": "2026-12-02T14:12:49Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 136
+   "ms": 199
   },
   "cdn37-restream-187": {
    "id": "cdn37-restream-187",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:41Z",
+   "checked_at": "2026-12-02T14:12:49Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -2216,12 +2245,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cdn37-restream-187.jpg",
-   "ms": 2316
+   "ms": 2711
   },
   "cdn37-iptvorg-cat": {
    "id": "cdn37-iptvorg-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:41Z",
+   "checked_at": "2026-12-02T14:12:51Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -2240,32 +2269,32 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cdn37-iptvorg-cat.jpg",
-   "ms": 2283
+   "ms": 2702
   },
   "cdn37-youtube": {
    "id": "cdn37-youtube",
    "kind": "youtube_live",
-   "checked_at": "2026-12-01T16:45:42Z",
-   "state": "untestable",
+   "checked_at": "2026-12-02T14:12:51Z",
+   "state": "not_live",
    "http": null,
    "height": null,
-   "reason": "YouTube bot check on this network (datacenter IP)",
-   "ms": 2140
+   "reason": "nothing live right now",
+   "ms": 705
   },
   "cdn37-auto-861353fc2d8b": {
    "id": "cdn37-auto-861353fc2d8b",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:42Z",
+   "checked_at": "2026-12-02T14:12:52Z",
    "state": "down",
    "http": 200,
    "height": 1080,
    "reason": "geo-block slate",
-   "ms": 585
+   "ms": 583
   },
   "cdn37-auto-e1c4a2784efd": {
    "id": "cdn37-auto-e1c4a2784efd",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:43Z",
+   "checked_at": "2026-12-02T14:12:52Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -2284,32 +2313,46 @@
    ],
    "codec_state": "ok",
    "thumbnail": "cdn37-auto-e1c4a2784efd.jpg",
-   "ms": 1397
+   "ms": 3768
   },
   "cdn37-auto-04e5e8a46aa7": {
    "id": "cdn37-auto-04e5e8a46aa7",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:43Z",
-   "state": "down",
-   "http": null,
-   "height": null,
-   "reason": "how to fix it, please visit the webpage mentioned above.",
-   "ms": 91
+   "checked_at": "2026-12-02T14:12:52Z",
+   "state": "ok",
+   "http": 200,
+   "height": 1080,
+   "reason": "ok",
+   "codecs": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1920,
+     "height": 1080
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio"
+    }
+   ],
+   "codec_state": "ok",
+   "thumbnail": "cdn37-auto-04e5e8a46aa7.jpg",
+   "ms": 3809
   },
   "co39-tva": {
    "id": "co39-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:44Z",
+   "checked_at": "2026-12-02T14:12:53Z",
    "state": "down",
-   "http": 502,
+   "http": 503,
    "height": null,
-   "reason": "HTTP 502",
-   "ms": 96
+   "reason": "HTTP 503",
+   "ms": 222
   },
   "co39-tva-cat": {
    "id": "co39-tva-cat",
    "kind": "catalog",
-   "checked_at": "2026-12-01T16:45:44Z",
+   "checked_at": "2026-12-02T14:12:53Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -2328,32 +2371,32 @@
    ],
    "codec_state": "ok",
    "thumbnail": "co39-tva-cat.jpg",
-   "ms": 1341
+   "ms": 4046
   },
   "coral39-auto-b81122aa8d70": {
    "id": "coral39-auto-b81122aa8d70",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:44Z",
+   "checked_at": "2026-12-02T14:12:54Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 96
+   "ms": 246
   },
   "coral39-auto-e41610692787": {
    "id": "coral39-auto-e41610692787",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:44Z",
+   "checked_at": "2026-12-02T14:12:54Z",
    "state": "down",
    "http": 404,
    "height": null,
    "reason": "HTTP 404",
-   "ms": 90
+   "ms": 228
   },
   "coral39-auto-71b5e215e8a9": {
    "id": "coral39-auto-71b5e215e8a9",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:44Z",
+   "checked_at": "2026-12-02T14:12:54Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -2372,12 +2415,12 @@
    ],
    "codec_state": "ok",
    "thumbnail": "coral39-auto-71b5e215e8a9.jpg",
-   "ms": 1432
+   "ms": 3903
   },
   "coral39-auto-f2918d2c15f7": {
    "id": "coral39-auto-f2918d2c15f7",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:44Z",
+   "checked_at": "2026-12-02T14:12:55Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -2396,32 +2439,32 @@
    ],
    "codec_state": "ok",
    "thumbnail": "coral39-auto-f2918d2c15f7.jpg",
-   "ms": 1410
+   "ms": 4130
   },
   "lic-yt": {
    "id": "lic-yt",
    "kind": "youtube_live",
-   "checked_at": "2026-12-01T16:45:44Z",
+   "checked_at": "2026-12-02T14:12:56Z",
    "state": "not_live",
    "http": null,
    "height": null,
    "reason": "nothing live right now",
-   "ms": 2160
+   "ms": 1955
   },
   "esc-yt": {
    "id": "esc-yt",
    "kind": "youtube_live",
-   "checked_at": "2026-12-01T16:45:45Z",
+   "checked_at": "2026-12-02T14:12:56Z",
    "state": "not_live",
    "http": null,
    "height": null,
    "reason": "nothing live right now",
-   "ms": 591
+   "ms": 573
   },
   "esc-radio-kebuena": {
    "id": "esc-radio-kebuena",
    "kind": "audio",
-   "checked_at": "2026-12-01T16:45:45Z",
+   "checked_at": "2026-12-02T14:12:57Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -2433,22 +2476,22 @@
     }
    ],
    "codec_state": "ok",
-   "ms": 965
+   "ms": 863
   },
   "agu-yt": {
    "id": "agu-yt",
    "kind": "youtube_live",
-   "checked_at": "2026-12-01T16:45:45Z",
+   "checked_at": "2026-12-02T14:12:57Z",
    "state": "not_live",
    "http": null,
    "height": null,
    "reason": "nothing live right now",
-   "ms": 2880
+   "ms": 716
   },
   "agu-radio-cdn": {
    "id": "agu-radio-cdn",
    "kind": "audio",
-   "checked_at": "2026-12-01T16:45:46Z",
+   "checked_at": "2026-12-02T14:12:57Z",
    "state": "ok",
    "http": 200,
    "height": null,
@@ -2460,37 +2503,37 @@
     }
    ],
    "codec_state": "ok",
-   "ms": 2010
+   "ms": 1878
   },
   "est-yt": {
    "id": "est-yt",
    "kind": "youtube_live",
-   "checked_at": "2026-12-01T16:45:46Z",
+   "checked_at": "2026-12-02T14:12:58Z",
    "state": "not_live",
    "http": null,
    "height": null,
    "reason": "nothing live right now",
-   "ms": 2085
+   "ms": 1745
   },
   "tor-yt": {
    "id": "tor-yt",
    "kind": "youtube_live",
-   "checked_at": "2026-12-01T16:45:46Z",
+   "checked_at": "2026-12-02T14:12:58Z",
    "state": "not_live",
    "http": null,
    "height": null,
    "reason": "nothing live right now",
-   "ms": 563
+   "ms": 665
   },
   "gig-tva": {
    "id": "gig-tva",
    "kind": "hls",
-   "checked_at": "2026-12-01T16:45:47Z",
+   "checked_at": "2026-12-02T14:12:58Z",
    "state": "down",
    "http": 502,
    "height": null,
    "reason": "HTTP 502",
-   "ms": 87
+   "ms": 219
   }
  }
 }
