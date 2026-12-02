@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-30T21:49:15.312118Z",
+  "updated": "2026-12-02T06:21:57.573293Z",
   "notes": "Seed config for Canales RD. 'verified' records a probe from a US datacenter on 2026-10-23; 'blocked'/'untested' sources may work from a Dominican or residential connection. Re-run tools/check_sources.py from the parents' network before release.",
   "defaults": {
     "user_agent": "CanalesRD/1.0 (Linux; Android; Fire TV) ExoPlayerLib/1.9.4",
@@ -1381,6 +1381,16 @@
           "id": "teleuniverso29-auto-e28fff8d54c5",
           "kind": "hls",
           "url": "https://ca.tvabierta.net/033.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "teleuniverso29-auto-b15cca6ba842",
+          "kind": "hls",
+          "url": "https://hls.tvabierta.net/hls/033.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
