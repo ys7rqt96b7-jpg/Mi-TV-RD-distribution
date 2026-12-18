@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T06:21:57.573293Z",
+  "updated": "2026-12-18T15:30:03.687842Z",
   "notes": "Seed config for Canales RD. 'verified' records a probe from a US datacenter on 2026-10-23; 'blocked'/'untested' sources may work from a Dominican or residential connection. Re-run tools/check_sources.py from the parents' network before release.",
   "defaults": {
     "user_agent": "CanalesRD/1.0 (Linux; Android; Fire TV) ExoPlayerLib/1.9.4",
@@ -435,6 +435,18 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from iptvorg"
+        },
+        {
+          "id": "telemicro5-auto-5a99c98d56f9",
+          "kind": "hls",
+          "url": "https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_dvr.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0 OS/10.0.26300"
+          },
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from iptvorg"
         }
       ]
     },
@@ -538,6 +550,16 @@
           "id": "antena7-auto-c3569bd67a5b",
           "kind": "hls",
           "url": "https://alba-do-antena7-antena7.stream.mediatiquestream.com/index.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from iptvorg"
+        },
+        {
+          "id": "antena7-auto-f8b07dd0c78a",
+          "kind": "hls",
+          "url": "https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
@@ -1113,6 +1135,18 @@
             "result": "ok",
             "note": "Live morning show 'Despierta RD' at check time; scheduled shows only."
           }
+        },
+        {
+          "id": "telecentro13-auto-ea2d80b90dff",
+          "kind": "hls",
+          "url": "https://live2.telemicro.com.do/abr/live/ref-a-live-telecentrocast-1080p/playlist_dvr.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0 OS/10.0.26300"
+          },
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from iptvorg"
         }
       ]
     },
@@ -1222,6 +1256,18 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "digital15-auto-093ec9643b21",
+          "kind": "hls",
+          "url": "https://live2.telemicro.com.do/abr/live/ref-a-live-digital15cast-1080p/playlist_dvr.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0 OS/10.0.26300"
+          },
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from iptvorg"
         }
       ]
     },
@@ -1636,6 +1682,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "cdndeportes36-auto-3078cb43828b",
+          "kind": "hls",
+          "url": "https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from iptvorg"
         }
       ]
     },
