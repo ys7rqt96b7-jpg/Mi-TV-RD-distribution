@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T15:30:03.687842Z",
+  "updated": "2026-12-19T14:48:59.666412Z",
   "notes": "Seed config for Canales RD. 'verified' records a probe from a US datacenter on 2026-10-23; 'blocked'/'untested' sources may work from a Dominican or residential connection. Re-run tools/check_sources.py from the parents' network before release.",
   "defaults": {
     "user_agent": "CanalesRD/1.0 (Linux; Android; Fire TV) ExoPlayerLib/1.9.4",
@@ -447,6 +447,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from iptvorg"
+        },
+        {
+          "id": "telemicro5-auto-4c133d911b43",
+          "kind": "hls",
+          "url": "https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -565,6 +575,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from iptvorg"
+        },
+        {
+          "id": "antena7-auto-f5045aa4c9af",
+          "kind": "hls",
+          "url": "https://stream.haislin.com/14tv/index.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -616,6 +636,16 @@
           "id": "telemedios8-auto-d1312d30b5eb",
           "kind": "hls",
           "url": "https://us.tvabierta.net/memfs/8c8c6f31-9a29-431e-b3c3-d4675498e53e.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "telemedios8-auto-88d044ebdafc",
+          "kind": "hls",
+          "url": "https://hls.tvabierta.net/hls/tvluz.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
@@ -713,6 +743,16 @@
             "tvg_id": "ColorVision.do"
           },
           "origin": "manual"
+        },
+        {
+          "id": "colorvision9-auto-99a9e536c683",
+          "kind": "hls",
+          "url": "https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -856,6 +896,16 @@
             "tvg_id": "TeleAntillas.do"
           },
           "origin": "manual"
+        },
+        {
+          "id": "teleantillas10-auto-6bb24435f64f",
+          "kind": "hls",
+          "url": "https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -988,6 +1038,16 @@
           "id": "telesistema11-auto-76ae596d5c74",
           "kind": "hls",
           "url": "https://ca.tvabierta.net/011.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "telesistema11-auto-441bdb8c1604",
+          "kind": "hls",
+          "url": "https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
@@ -1147,6 +1207,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from iptvorg"
+        },
+        {
+          "id": "telecentro13-auto-08359aeaa821",
+          "kind": "hls",
+          "url": "https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/chunks.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -1268,6 +1338,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from iptvorg"
+        },
+        {
+          "id": "digital15-auto-cdb9208f18e1",
+          "kind": "hls",
+          "url": "https://live.obslivestream.com/makaomux/index.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -1363,6 +1443,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "cielotv20-auto-c9de3a590db7",
+          "kind": "hls",
+          "url": "https://stream.haislin.com/ahoratv/index.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -1437,6 +1527,16 @@
           "id": "teleuniverso29-auto-b15cca6ba842",
           "kind": "hls",
           "url": "https://hls.tvabierta.net/hls/033.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "teleuniverso29-auto-e82e8db9f255",
+          "kind": "hls",
+          "url": "https://streamunoapp.com:3366/live/telemetrolive.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
@@ -1597,6 +1697,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "vtv32-auto-197175f4ebea",
+          "kind": "hls",
+          "url": "https://vpss2003.streamprolive.com/hls/live.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -1692,6 +1802,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from iptvorg"
+        },
+        {
+          "id": "cdndeportes36-auto-92549a7ba818",
+          "kind": "hls",
+          "url": "https://host.streamingnation.live:3940/live/caobatvlive.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -1829,6 +1949,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "cdn37-auto-eae5ed0a9983",
+          "kind": "hls",
+          "url": "https://livetv.305streamhd.com:3868/live/bagogeublive.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -1900,6 +2030,16 @@
           "id": "coral39-auto-f2918d2c15f7",
           "kind": "hls",
           "url": "https://hls.tvabierta.net/hls/ztv.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "coral39-auto-ececd923d061",
+          "kind": "hls",
+          "url": "https://edge.essastream.com/telecanal12/index.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
