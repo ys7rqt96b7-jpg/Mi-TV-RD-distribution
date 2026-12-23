@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:20:27.917975Z",
+  "updated": "2026-12-23T16:08:03.808000Z",
   "notes": "Seed config for Canales RD. 'verified' records a probe from a US datacenter on 2026-10-23; 'blocked'/'untested' sources may work from a Dominican or residential connection. Re-run tools/check_sources.py from the parents' network before release.",
   "defaults": {
     "user_agent": "CanalesRD/1.0 (Linux; Android; Fire TV) ExoPlayerLib/1.9.4",
@@ -671,6 +671,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "telemedios8-auto-5be908dbc118",
+          "kind": "hls",
+          "url": "https://tvabierta.net/dm/x9hvyy0.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -778,6 +788,16 @@
           "id": "colorvision9-auto-f5045aa4c9af",
           "kind": "hls",
           "url": "https://stream.haislin.com/14tv/index.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "colorvision9-auto-c2903da125c2",
+          "kind": "hls",
+          "url": "https://tvabierta.net/dm/x7gy059.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
@@ -946,6 +966,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "teleantillas10-auto-99a9e536c683",
+          "kind": "hls",
+          "url": "https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -1098,6 +1128,16 @@
           "id": "telesistema11-auto-88d044ebdafc",
           "kind": "hls",
           "url": "https://hls.tvabierta.net/hls/tvluz.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "telesistema11-auto-21d8afe4f7a5",
+          "kind": "hls",
+          "url": "https://server2grupocam.com/teleunion/TU/playlist.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
@@ -1262,6 +1302,16 @@
           "id": "telecentro13-auto-08359aeaa821",
           "kind": "hls",
           "url": "https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/chunks.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "telecentro13-auto-d8b746a923fa",
+          "kind": "hls",
+          "url": "https://72.251.5.171:8443/live/digital15cast_1080p/playlist.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
@@ -1523,6 +1573,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "cielotv20-auto-6d6129875afd",
+          "kind": "hls",
+          "url": "https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -1617,6 +1677,16 @@
           "id": "teleuniverso29-auto-c11b07664057",
           "kind": "hls",
           "url": "https://stream.elseis.do/canal6/live_480.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "teleuniverso29-auto-7fe81a9b4a63",
+          "kind": "hls",
+          "url": "https://tvabierta.net/dm/xaio352.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
