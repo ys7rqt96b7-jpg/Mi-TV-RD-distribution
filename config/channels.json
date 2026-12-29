@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T16:00:22.598536Z",
+  "updated": "2026-12-29T16:53:05.602593Z",
   "notes": "Seed config for Canales RD. 'verified' records a probe from a US datacenter on 2026-10-23; 'blocked'/'untested' sources may work from a Dominican or residential connection. Re-run tools/check_sources.py from the parents' network before release.",
   "defaults": {
     "user_agent": "CanalesRD/1.0 (Linux; Android; Fire TV) ExoPlayerLib/1.9.4",
@@ -1907,6 +1907,16 @@
           "priority": 70,
           "tier": "partial",
           "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "vtv32-auto-a42f8a09a17a",
+          "kind": "hls",
+          "url": "https://tvabierta.net/dm/x9ijobo.m3u8",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
         }
       ]
     },
@@ -2027,6 +2037,16 @@
           "id": "cdndeportes36-auto-b6fcdc7f2d33",
           "kind": "hls",
           "url": "https://tvabierta.net/dm/xb1ndqm.m3u8?quality=480",
+          "headers": {},
+          "origin": "auto",
+          "priority": 70,
+          "tier": "partial",
+          "notes": "Discovered from tvabierta"
+        },
+        {
+          "id": "cdndeportes36-auto-cc8634950e55",
+          "kind": "hls",
+          "url": "https://tvabierta.net/dm/xb1ndqm.m3u8",
           "headers": {},
           "origin": "auto",
           "priority": 70,
